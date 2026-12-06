@@ -21,6 +21,10 @@
         "views/account_tax_view.xml",
         "security/ir.access.csv",
     ],
-    "images": ["images/tax_balance.png"],
+    "assets": {
+        "web.assets_tests": [
+            "account_tax_balance/static/tests/tours/*",
+        ],
+    },
     "pre_init_hook": "pre_init_hook",
 }
